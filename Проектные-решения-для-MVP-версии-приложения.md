@@ -54,7 +54,7 @@
 
 ## Модель данных и словарь данных
 Концептуальная модель данных
-![image](https://github.com/Personal-training-and-nutrition/Personal-training-and-nutrition/assets/143650443/cd164b39-4a43-46e0-9986-f753d0c6ca57)
+![Концептуальный уровень (1)](https://github.com/Personal-training-and-nutrition/Personal-training-and-nutrition/assets/143650443/0e4ffe66-0ff0-47ce-9feb-c8576916fff6)
 
 ## Модель потоков данных
 DFD диаграмма логического уровня
