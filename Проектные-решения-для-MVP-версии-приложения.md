@@ -56,6 +56,10 @@
 Концептуальная модель данных
 ![image](https://github.com/Personal-training-and-nutrition/Personal-training-and-nutrition/assets/143650443/cd164b39-4a43-46e0-9986-f753d0c6ca57)
 
+## Модель потоков данных
+DFD диаграмма логического уровня
+![1](https://github.com/Personal-training-and-nutrition/Personal-training-and-nutrition/assets/143650443/d31eb2cb-7c06-49e0-b2cc-2d558a8e7c0d)
+
 ## Способ использования продукта
 ## Решения по архитектуре (?)
 ## Решения по интеграции (?)
